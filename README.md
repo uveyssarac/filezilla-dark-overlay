@@ -4,6 +4,8 @@ An unofficial dark theme for the FileZilla client on Windows.
 
 [Türkçe](#türkçe)
 
+![FileZilla with the dark overlay, showing demo files](screenshot.png)
+
 FileZilla 3.72.1 has no dark mode on Windows. This small program places a
 click-through layer over FileZilla's windows and inverts their colors with the
 Windows Magnification API. It does not modify FileZilla's files or settings,
